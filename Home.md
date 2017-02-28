@@ -1,2 +1,2 @@
-(https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjvhb_DpLPSAhUF5yYKHbgKAo0QjxwIAw&url=https%3A%2F%2Fsourcesofstrength.org%2Fcategory%2Funcategorized%2F&psig=AFQjCNEgtuWguAcoXE-5sJYQhO1SlDMqxA&ust=1488388268288745)
+[PHS SOS] (https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjvhb_DpLPSAhUF5yYKHbgKAo0QjxwIAw&url=https%3A%2F%2Fsourcesofstrength.org%2Fcategory%2Funcategorized%2F&psig=AFQjCNEgtuWguAcoXE-5sJYQhO1SlDMqxA&ust=1488388268288745)
 Welcome to the Pope-SOS wiki!
